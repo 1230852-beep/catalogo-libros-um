@@ -1,0 +1,26 @@
+:root {
+  --um-navy: #1b365d;
+  --um-blue: #2b6cb0;
+}
+
+.bg-um {
+  background-color: var(--um-navy) !important;
+}
+
+.book-card {
+  transition: transform 0.15s ease, box-shadow 0.15s ease;
+  border-radius: 10px;
+}
+
+.book-card:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 0.5rem 1rem rgba(0, 0, 0, 0.08) !important;
+}
+
+.book-cat {
+  font-size: 0.74rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  color: var(--um-blue);
+  letter-spacing: 0.04em;
+}
