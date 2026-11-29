@@ -26,7 +26,7 @@ catalogo_libros_u3/
     ├── CHECKLIST_Y_PRUEBAS_FASE4_5.md           # Checklist de verificación y guía de evidencias
     └── DOCUMENTO_ARQUITECTURA_Y_REFLEXION.md    # Documento final de 4 capas (Fase 5)
 ```
-
+Video de evidencia: https://drive.google.com/drive/folders/1vSRU-m3c_-reRGp0YeLsGvCH9YwrKzKp?usp=sharing
 ## Instalación Rápida (MAMP / XAMPP / Docker)
 
 1. Copia la carpeta `catalogo_libros_u3` dentro de `htdocs/` (XAMPP/MAMP).
